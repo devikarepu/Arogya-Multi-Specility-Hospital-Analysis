@@ -161,12 +161,10 @@ This project helps management:
 
 # 📸 Dashboard Preview
 
-> Add your dashboard screenshot here.
+<img width="1138" height="610" alt="Screenshot 2026-08-03 182913" src="https://github.com/user-attachments/assets/0b7b706d-bb04-4995-8569-99b0f8773961" />
+<img width="1147" height="601" alt="Screenshot 2026-08-03 182938" src="https://github.com/user-attachments/assets/bb090904-1027-4682-bd3c-dc205d74a3f0" />
 
-```
-Images/
-└── Hospital_Dashboard.png
-```
+
 
 ---
 
